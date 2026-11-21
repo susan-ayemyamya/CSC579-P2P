@@ -11,3 +11,6 @@ keys/
 
 # Security alert logs (created while peers run)
 alerts/
+
+# Simulation experiment results (CSV files and plots)
+simulation/results/
